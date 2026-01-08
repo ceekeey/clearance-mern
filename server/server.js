@@ -14,9 +14,7 @@ app.use(cors());
 app.use(express.json());
 
 mongoose
-  .connect(
-    "mongodb+srv://ceekeey:S2OKaRizwlEgcknz@cluster0.h7xwc0k.mongodb.net/school_clearance?appName=Cluster0"
-  )
+  .connect("mongodb+srv://admin:")
   .then(() => console.log("MongoDB Connected"))
   .catch((err) => console.log(err));
 
